@@ -1,5 +1,3 @@
-**Wiki do Controle de Robô Manipulador:**
-
 1. **configurarMotores()**
    - *Descrição:* Configura os motores de passo com velocidade máxima e aceleração.
    - *Uso:* `configurarMotores();`
